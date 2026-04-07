@@ -1,0 +1,5 @@
+Add a 200x200 grain/noise PNG texture as grain.png in this directory.
+A subtle film grain or paper texture works best.
+Opacity is controlled in CSS (0.04 default, 0.07 for vault).
+
+Free sources: https://grainy-gradients.vercel.app/ or generate with any image editor.
